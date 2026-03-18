@@ -1,0 +1,13 @@
+# ===================================================================
+# s7 properties  s7 配置文件
+# ===================================================================
+s7:
+  plcList:
+    - plcName: 1#plc
+      equipConnection:
+        statusListener: true
+        address: 192.168.12.225
+        shortListennerList:
+        bitListennerList:
+        booleanListennerList:
+        intListenerList: TakeStatusDataListener#DB8.0,PutStatusDataListener#DB8.2,ContainerOpeningDataListener#DB8.54

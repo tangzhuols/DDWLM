@@ -1,0 +1,38 @@
+spring:
+  application:
+    name: DDWLM
+  profiles:
+    active: dev,emqtt,locmysql
+  jackson:
+    time-zone: GMT+8
+    date-format: yyyy-MM-dd HH:mm:ss
+  aop:
+    proxy-target-class: true
+  freemarker:
+    check-template-location=false: false
+
+management:
+  security:
+    enabled: false #关掉安全认证
+  context-path: /management #actuator的访问路径
+
+#mybatis-plus
+mybatis-plus:
+  mapper-locations: classpath:/mapper/*/*Mapper.xml
+  typeAliasesPackage: com.kc.evo.lang.ddwlm.domain
+  global-config:
+    id-type: 3
+    field-strategy: 2
+    auto-set-db-type: true
+    db-column-underline: true
+    refresh-mapper: true
+    capital-mode: true
+  configuration:
+    map-underscore-to-camel-case: true
+    cache-enabled: false
+    #驼峰下划线转换
+    db-colum-underline: true
+    #数据库大写下划线转换
+    is-capital-mode: true
+
+

@@ -1,0 +1,13 @@
+server:
+  port: 8082
+  tomcat:
+    uri-encoding: utf-8
+  multipart:
+    enabled: true
+    file-size-threshold: 0
+    maxFileSize: 100MB
+    maxRequestSize: 100MB
+
+integration:
+  webservice:
+    address: http://127.0.0.1:8002/ws/baseData

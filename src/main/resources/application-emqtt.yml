@@ -1,0 +1,18 @@
+## ===================================================================
+ ## Emqtt 属性配置文件
+ ##  该配置用于解析与添加对应的EmqttClient 主题 相关的配置文件,\
+ ##   *  该说明该配置文件请勿修改,存在对应的顺序,涉及到对应的电能存储存顺序
+ ## ===================================================================
+spring:
+  mqtt:
+#    host-url: tcp://10.233.5.129:1883
+    host-url: tcp://127.0.0.1:1883
+    username: admin
+    password: public
+    client-id: service
+    default-topic: topic
+    mqttList:
+      - mqttName: scada
+        qtt:
+          toptics: UsartServer/[0002]/RS232_1/Publish,
+            UsartServer/[0002]/RS232_2/Publish
